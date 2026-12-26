@@ -1,0 +1,22 @@
+# Build artifacts & generated configs
+build/
+managed_components/
+dependencies.lock
+sdkconfig
+sdkconfig.old
+*.bin
+*.elf
+*.map
+
+# Local agent instructions & private/exported files
+AGENTS.md
+*.pdf
+*.log
+output.txt
+
+# Editor & OS metadata
+.cache/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
